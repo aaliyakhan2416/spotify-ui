@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Spotify UI Clone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <!-- left -->
+    <div class="left">
+      <div class="spotify-logo">
+        <i class="fa-brands fa-spotify"></i>
+      </div>
+
+      <div class="home-btn">
+        <i class="fa fa-home"></i>
+      </div>
+
+      <div class="search-bar">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="What do you want to play?" />
+        <i class="fa fa-box-archive"></i>
+      </div>
+    </div>
+
+    <!-- right -->
+    <div class="right">
+      <p>Premium</p>
+      <p>Support</p>
+      <p>Download</p>
+
+      <div class="divider"></div>
+
+      <span class="install">
+        <i class="fa fa-circle-down"></i> Install App
+      </span>
+
+      <span>Sign up</span>
+      <button class="login-btn">Log in</button>
+    </div>
+  </header>
+
+  <!-- container -->
+  <div class="container">
+    <aside>
+      <div class="library">
+        <p>Your Library</p>
+        <i><i class="fa-solid fa-plus"></i></i>
+      </div>
+      <div class="details">
+        <div class="create-playlist">
+          <p>Create your first playlist</p>
+          <pre>It's easy,we'll help you</pre>
+          <button>Create playlist</button>
+        </div>
+
+        <div class="create-playlist">
+          <p>Let's find some podcasts to<br>follow</p>
+          <pre>We'll keep you updtaed on new
+episodes</pre>
+          <button>Browse podcasts</button>
+        </div>
+      </div>
+      <div class="lib-footer">
+        <pre>Legal Safety&PrivacyCenter
+PrivacyPolicy Cookies Aboutadds
+Accessibility
+</pre>
+        <p>Cookies</p>
+      </div>
+      <div class="lang">
+        <i class="fa-solid fa-globe"></i>
+        <h5>English</h5>
+      </div>
+    </aside>
+    <!-- main -->
+    <main>
+      <div class="trending">
+        <div class="text">
+          <h2>Trending Songs</h2>
+          <p>Show all</p>
+        </div>
+      <div class="cards">
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/sanam.png" alt="">
+    </div>
+    <h3>Sanam Teri Kasam</h3>
+     <p>Himesh Reshmiya</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/chikiri.jpg" alt="">
+    </div>
+    <h3>Chikiri chikiri</h3>
+      <p>From"Peddi</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/haseen.jpg" alt="">
+    </div>
+    <h3>Haseen</h3>
+     <p>Talwinder</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/galsun.jpg" alt="">
+    </div>
+    <h3>Galsun</h3>
+     <p>Rockstar</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/i am done.jpg" alt="">
+    </div>
+    <h3>I am done</h3>
+    <p>Maan Panu</p>
+  </div>
+
+ <div class="card">
+    <div class="img-container">
+      <img src="./assests/ankhye.jpg" alt="">
+    </div>
+    <h3>Ankhye</h3>
+     <p>Aala,Vampire</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <!-- <i class="fa-solid fa-play"></i> -->
+      <img src="./assests/apsara.jpg" alt="">
+    </div>
+    <h3>Apsara</h3>
+     <p>Jani,Bunny,Asees</p>
+  </div>
+
+ <div class="card">
+    <div class="img-container">
+      <img src="./assests/midnight.jpg" alt="">
+    </div>
+    <h3>Midnight calls</h3>
+     <p>Starboy X</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/dooron.jpg" alt="">
+    </div>
+    <h3>Dooron</h3>
+     <p>Paresh Pahuja</p>
+  </div>
+</div>
+
+<br>
+<!-- POPULAR -->
+
+  <!-- <main> -->
+      <div class="trending">
+        <div class="text">
+          <h2>Popular songs</h2>
+          <p>Show all</p>
+        </div>
+      <div class="cards">
+  <div class="card">
+    <div class="img-container2">
+      <img src="./assests/anirudh.jpg" alt="">
+    </div>
+    <h3>Anirudh</h3>
+      <p>Artist</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container2">
+      <img src="./assests/arrehman.jpg" alt="">
+    </div>
+    <h3>A.R Rehman </h3>
+        <p>Artist</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container2">
+      <img src="./assests/arijit.jpg" alt="">
+    </div>
+    <h3>Arijit Singh</h3>
+      <p>Artist</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container2">
+      <img src="./assests/atif.jpg" alt="">
+    </div>
+    <h3>Atif Aslam</h3>
+      <p>Artist</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container2">
+      <img src="./assests/pritam.jpg" alt="">
+    </div>
+    <h3>Pritam</h3>
+      <p>Artist</p>
+  </div>
+
+ <div class="card">
+    <div class="img-container2">
+      <img src="./assests/sachinjigar.jpg" alt="">
+    </div>
+    <h3>Sachin Jigar</h3>
+      <p>Artist</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container2">
+      <!-- <i class="fa-solid fa-play"></i> -->
+      <img src="./assests/vishalshekhar.jpg" alt="">
+    </div>
+    <h3>Vishal & Shekhar</h3>
+        <p>Artist</p>
+  </div>
+
+ <div class="card">
+    <div class="img-container2">
+      <img src="./assests/yoyo.jpg" alt="">
+    </div>
+    <h3>Honey Singh</h3>
+      <p>Artist</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container2">
+      <img src="./assests/udit.jpg" alt="">
+    </div>
+    <h3>Udit narayan</h3>
+     <p>Artist</p>
+  </div>
+</div>
+
+
+<!-- sec3 -->
+  <div class="trending">
+        <div class="text">
+          <h2>Popular albums and singles</h2>
+          <p>Show all</p>
+        </div>
+      <div class="cards">
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/ishq.jpg" alt="">
+    </div>
+    <h3>Ishq</h3>
+     <p>Faheem Abdullah</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/dhundala.jpg" alt="">
+    </div>
+    <h3>dhundala</h3>
+      <p>Talwinder</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/raatbhar.jpg" alt="">
+    </div>
+    <h3>Raat bhar</h3>
+     <p>De de Pyaar de</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/galsun.jpg" alt="">
+    </div>
+    <h3>Galsun</h3>
+     <p>Rockstar</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/i am done.jpg" alt="">
+    </div>
+    <h3>I am done</h3>
+    <p>Maan Panu</p>
+  </div>
+
+ <div class="card">
+    <div class="img-container">
+      <img src="./assests/ankhye.jpg" alt="">
+    </div>
+    <h3>Ankhye</h3>
+     <p>Aala,Vampire</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <!-- <i class="fa-solid fa-play"></i> -->
+      <img src="./assests/apsara.jpg" alt="">
+    </div>
+    <h3>Apsara</h3>
+     <p>Jani,Bunny,Asees</p>
+  </div>
+
+ <div class="card">
+    <div class="img-container">
+      <img src="./assests/midnight.jpg" alt="">
+    </div>
+    <h3>Midnight calls</h3>
+     <p>Starboy X</p>
+  </div>
+
+  <div class="card">
+    <div class="img-container">
+      <img src="./assests/dooron.jpg" alt="">
+    </div>
+    <h3>Dooron</h3>
+     <p>Paresh Pahuja</p>
+  </div>
+</div>
+
+
+
+ <div class="trending">
+        <div class="text">
+          <h2>Popular Radio</h2>
+          <p>Show all</p>
+        </div>
+      <div class="cards">
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/radio1.jpg" alt="">
+    </div>
+     <p>With sachin-jigar, jeet gaanguli, atif..</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/radio2.jpg" alt="">
+    </div>
+      <p>With pritam, vishal- shekhar, shaarib tos...</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/radio3.jpg" alt="">
+    </div>
+     <p>with a.r.rehman, atif aslam ,arijit sing a...</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/radio4.jpg" alt="">
+    </div>
+     <p>With vinod rathod ,kumar sanu,udit...</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/radio5.jpg" alt="">
+    </div>
+    <p>with shubh, karan aujla, AP dhillon and...</p>
+  </div>
+
+ <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/radio6.jpg" alt="">
+    </div>
+     <p>with hariharan, unnikrishnan, anirudh...</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <!-- <i class="fa-solid fa-play"></i> -->
+      <img src="./assests/radio7.jpg" alt="">
+    </div>
+     <p>with pritam, guru randhawa, harrdy.</p>
+  </div>
+
+ <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/radio8.jpg" alt="">
+    </div>
+     <p>Starboy X</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/radio9.jpg" alt="">
+    </div>
+     <p>Paresh Pahuja</p>
+  </div>
+</div>
+
+
+<!-- charts -->
+ <div class="trending">
+        <div class="text">
+          <h2>Featured charts</h2>
+          <p>Show all</p>
+        </div>
+      <div class="cards">
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/feature1.jpg" alt="">
+    </div>
+     <p>With sachin-jigar, jeet gaanguli, atif..</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/feature2.jpg" alt="">
+    </div>
+      <p>With pritam, vishal- shekhar, shaarib tos...</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/feature3 (1).jpg" alt="">
+    </div>
+     <p>with a.r.rehman, atif aslam ,arijit sing a...</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/feature4.jpg" alt="">
+    </div>
+     <p>With vinod rathod ,kumar sanu,udit...</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/feature5.jpg" alt="">
+    </div>
+    <p>with shubh, karan aujla, AP dhillon and...</p>
+  </div>
+
+ <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/feature6.jpg" alt="">
+    </div>
+     <p>with hariharan, unnikrishnan, anirudh...</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <!-- <i class="fa-solid fa-play"></i> -->
+      <img src="./assests/feature1.jpg" alt="">
+    </div>
+     <p>with pritam, guru randhawa, harrdy.</p>
+  </div>
+
+ <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/feature2.jpg" alt="">
+    </div>
+     <p>Starboy X</p>
+  </div>
+
+  <div class="card2">
+    <div class="img-container3">
+      <img src="./assests/feature3 (1).jpg" alt="">
+    </div>
+     <p>Paresh Pahuja</p>
+  </div>
+</div>
+
+
+
+
+
+
+
+      </div>
+
+    </main>
+
+  </div>
+
+
+
+  <footer class="spotify-footer">
+
+  <div class="footer-top">
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <p>About</p>
+      <p>Jobs</p>
+      <p>For the Record</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Communities</h4>
+      <p>For Artists</p>
+      <p>Developers</p>
+      <p>Advertising</p>
+      <p>Investors</p>
+      <p>Vendors</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Useful links</h4>
+      <p>Support</p>
+      <p>Free Mobile App</p>
+      <p>Popular by Country</p>
+      <p>Import your music</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Spotify Plans</h4>
+      <p>Premium Lite</p>
+      <p>Premium Standard</p>
+      <p>Premium Platinum</p>
+      <p>Premium Student</p>
+      <p>Spotify Free</p>
+    </div>
+
+    <div class="footer-social">
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-facebook"></i>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Spotify AB
+  </div>
+
+</footer>
+
+  <div>
+
+
+    <script src="https://kit.fontawesome.com/b756699ead.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/07bd1b777d.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
